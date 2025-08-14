@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Blog Assistant - GitHub Pages</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 600px;
+            margin: 20px;
+        }
+        .logo {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+        }
+        .description {
+            color: #666;
+            font-size: 1.2em;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+        .buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .btn {
+            padding: 15px 30px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1em;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: transform 0.3s ease;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+        .btn-primary {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+        }
+        .btn-secondary {
+            background: #f8f9fa;
+            color: #333;
+            border: 2px solid #dee2e6;
+        }
+        .features {
+            margin-top: 40px;
+            text-align: left;
+        }
+        .feature {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+        .feature-icon {
+            font-size: 1.5em;
+            margin-right: 15px;
+            width: 30px;
+        }
+        .github-link {
+            margin-top: 30px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🤖</div>
+        <h1>AI Blog Assistant</h1>
+        <p class="description">
+            A powerful AI-powered blog generation tool that creates comprehensive blog posts 
+            from PDF documents and YouTube videos using Google Gemini AI.
+        </p>
+        
+        <div class="buttons">
+            <a href="https://share.streamlit.io/your-username/blog-assistant/main/complete_app.py" class="btn btn-primary">
+                🚀 Try Live Demo
+            </a>
+            <a href="https://github.com/your-username/blog-assistant" class="btn btn-secondary">
+                📁 View on GitHub
+            </a>
+        </div>
+        
+        <div class="features">
+            <h3>✨ Key Features:</h3>
+            <div class="feature">
+                <span class="feature-icon">📄</span>
+                <span>PDF Processing & Text Extraction</span>
+            </div>
+            <div class="feature">
+                <span class="feature-icon">🎥</span>
+                <span>YouTube Video Transcript Processing</span>
+            </div>
+            <div class="feature">
+                <span class="feature-icon">🤖</span>
+                <span>AI Blog Generation with Gemini 2.5</span>
+            </div>
+            <div class="feature">
+                <span class="feature-icon">📚</span>
+                <span>Knowledge Base Management</span>
+            </div>
+            <div class="feature">
+                <span class="feature-icon">💬</span>
+                <span>Interactive Chat Interface</span>
+            </div>
+            <div class="feature">
+                <span class="feature-icon">📥</span>
+                <span>Download Generated Blogs</span>
+            </div>
+        </div>
+        
+        <div class="github-link">
+            <strong>🔧 Local Setup:</strong><br>
+            <code>git clone https://github.com/your-username/blog-assistant.git</code><br>
+            <code>pip install -r requirements.txt</code><br>
+            <code>streamlit run complete_app.py</code>
+        </div>
+        
+        <div style="margin-top: 30px; color: #666; font-size: 0.9em;">
+            Made with ❤️ by <a href="mailto:chandiransrm@gmail.com" style="color: #667eea;">chandiransrm@gmail.com</a>
+        </div>
+    </div>
+</body>
+</html>
