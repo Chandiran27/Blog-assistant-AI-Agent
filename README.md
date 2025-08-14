@@ -21,7 +21,7 @@ A powerful AI-powered blog generation tool that creates comprehensive blog posts
 
 ## 🚀 Live Demo
 
-**Try the AI Blog Assistant online:** [Demo Link](https://chandiransrm.github.io/Blog-assistant-AI-Agent)
+**Try the AI Blog Assistant online:** [Demo Link](https://chandiran27.github.io/Blog-assistant-AI-Agent)
 
 ## 📋 Prerequisites
 
@@ -33,7 +33,7 @@ A powerful AI-powered blog generation tool that creates comprehensive blog posts
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/chandiransrm/Blog-assistant-AI-Agent.git
+git clone https://github.com/Chandiran27/Blog-assistant-AI-Agent.git
 cd Blog-assistant-AI-Agent
 ```
 
@@ -220,8 +220,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Support
 
 - **Email**: chandiransrm@gmail.com
-- **GitHub Issues**: [Create an issue](https://github.com/chandiransrm/Blog-assistant-AI-Agent/issues)
-- **Documentation**: [Wiki](https://github.com/chandiransrm/Blog-assistant-AI-Agent/wiki)
+- **GitHub Issues**: [Create an issue](https://github.com/Chandiran27/Blog-assistant-AI-Agent/issues)
+- **Documentation**: [Wiki](https://github.com/Chandiran27/Blog-assistant-AI-Agent/wiki)
 
 ## 🔄 Version History
 
