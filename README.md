@@ -15,11 +15,13 @@ A powerful AI-powered blog generation tool that creates comprehensive blog posts
 - **📚 Knowledge Base**: Store and manage processed content for future reference
 - **💬 Interactive Chat**: Generate blogs through natural language requests
 - **📥 Download Functionality**: Save generated blogs as text files
+- **💾 Persistent Storage**: All data automatically saved and persists between sessions
+- **🛠️ Data Management**: Backup, restore, and clear data with built-in tools
 - **🎨 Modern UI**: Clean and intuitive Streamlit interface
 
 ## 🚀 Live Demo
 
-**Try the AI Blog Assistant online:** [Demo Link](https://your-username.github.io/blog-assistant)
+**Try the AI Blog Assistant online:** [Demo Link](https://chandiransrm.github.io/Blog-assistant-AI-Agent)
 
 ## 📋 Prerequisites
 
@@ -31,8 +33,8 @@ A powerful AI-powered blog generation tool that creates comprehensive blog posts
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/blog-assistant.git
-cd blog-assistant
+git clone https://github.com/chandiransrm/Blog-assistant-AI-Agent.git
+cd Blog-assistant-AI-Agent
 ```
 
 ### 2. Install Dependencies
@@ -47,11 +49,21 @@ pip install -r requirements.txt
 4. Copy your API key (starts with "AIza...")
 
 ### 4. Run the Application
+
+#### Windows (Easiest)
+- Double-click `start_app.bat` to launch the complete app
+- Or double-click `start_simple_app.bat` for the simple version
+
+#### Command Line
 ```bash
-streamlit run complete_app.py
+# Complete app (recommended)
+streamlit run complete_app.py --server.address localhost --server.port 8505
+
+# Simple app
+streamlit run simple_app.py --server.address localhost --server.port 8504
 ```
 
-The app will be available at: `http://localhost:8501`
+The app will be available at: `http://localhost:8505` (complete) or `http://localhost:8504` (simple)
 
 ## 🎯 How to Use
 
@@ -76,11 +88,16 @@ The app will be available at: `http://localhost:8501`
 ## 📁 Project Structure
 
 ```
-blog-assistant/
-├── complete_app.py          # Main Streamlit application
+Blog-assistant-AI-Agent/
+├── complete_app.py          # Main Streamlit application with persistent storage
 ├── simple_app.py           # Basic version for testing
+├── start_app.bat           # Windows batch file to start complete app
+├── start_simple_app.bat    # Windows batch file to start simple app
+├── manage_data.py          # Data management utility
+├── manage_data.bat         # Windows batch file for data management
 ├── requirements.txt        # Python dependencies
 ├── README.md              # Project documentation
+├── QUICK_START.md         # Quick start guide
 ├── .gitignore             # Git ignore file
 ├── LICENSE                # MIT License
 └── utils/                 # Utility modules
@@ -203,8 +220,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Support
 
 - **Email**: chandiransrm@gmail.com
-- **GitHub Issues**: [Create an issue](https://github.com/your-username/blog-assistant/issues)
-- **Documentation**: [Wiki](https://github.com/your-username/blog-assistant/wiki)
+- **GitHub Issues**: [Create an issue](https://github.com/chandiransrm/Blog-assistant-AI-Agent/issues)
+- **Documentation**: [Wiki](https://github.com/chandiransrm/Blog-assistant-AI-Agent/wiki)
 
 ## 🔄 Version History
 
@@ -215,6 +232,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Made with ❤️ by [Your Name]**
+**Made with ❤️ by Chandiran S**
 
 ⭐ **Star this repository if you find it helpful!**
